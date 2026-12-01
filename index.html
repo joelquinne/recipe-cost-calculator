@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recipe Cost Calculator</title>
+<style>
+body{font-family:Arial;background:#fefce8;padding:25px}
+main{max-width:470px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#a16207;color:white;border:0;cursor:pointer}
+li{padding:10px;background:#fef9c3;margin:8px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Recipe Cost Calculator</h1>
+<input id="ingredient" placeholder="Ingredient name">
+<input id="cost" type="number" min="0" step="any" placeholder="Ingredient cost">
+<button id="add">Add Ingredient</button>
+<h2 id="total">Total Cost: 0.00</h2>
+<ul id="list"></ul>
+</main>
+<script>
+const ingredient=document.getElementById("ingredient");
+const cost=document.getElementById("cost");
+const list=document.getElementById("list");
+const total=document.getElementById("total");
+let ingredients=[];
+
+function render(){
+list.innerHTML="";
+let sum=0;
+ingredients.forEach((item,index)=>{
+sum+=item.cost;
+const li=document.createElement("li");
+li.textContent=item.name+" — "+item.cost.toFixed(2)+" ";
+const del=document.createElement("button");
+del.textContent="Remove";
+del.onclick=()=>{
+ingredients.splice(index,1);
+render();
+};
+li.append(del);
+list.append(li);
+});
+total.textContent="Total Cost: "+sum.toFixed(2);
+}
+document.getElementById("add").onclick=()=>{
+const name=ingredient.value.trim();
+const value=Number(cost.value);
+if(!name||cost.value===""||!Number.isFinite(value)||value<0){
+alert("Enter valid ingredient details.");
+return;
+}
+ingredients.push({name,cost:value});
+ingredient.value="";
+cost.value="";
+render();
+};
+render();
+</script>
+</main>
+</body>
+</html>
