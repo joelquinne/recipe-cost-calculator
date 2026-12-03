@@ -10,3 +10,5 @@ A simple tool for calculating recipe costs.
 
 ## Purpose
 To help users understand cooking costs.
+## Usage
+Enter ingredient quantities and prices to estimate the total recipe cost.
