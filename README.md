@@ -12,3 +12,5 @@ A simple tool for calculating recipe costs.
 To help users understand cooking costs.
 ## Usage
 Enter ingredient quantities and prices to estimate the total recipe cost.
+## Example
+Calculate the combined cost of flour, eggs, and milk.
