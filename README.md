@@ -14,3 +14,5 @@ To help users understand cooking costs.
 Enter ingredient quantities and prices to estimate the total recipe cost.
 ## Example
 Calculate the combined cost of flour, eggs, and milk.
+## Project Goals
+Help users understand and estimate recipe expenses.
