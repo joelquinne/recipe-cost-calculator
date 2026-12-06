@@ -16,3 +16,6 @@ Enter ingredient quantities and prices to estimate the total recipe cost.
 Calculate the combined cost of flour, eggs, and milk.
 ## Project Goals
 Help users understand and estimate recipe expenses.
+## Key Benefits
+- Clear ingredient costs
+- Easier recipe budgeting
