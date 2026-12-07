@@ -19,3 +19,5 @@ Help users understand and estimate recipe expenses.
 ## Key Benefits
 - Clear ingredient costs
 - Easier recipe budgeting
+## Future Improvements
+- Add cost-per-serving calculations.
