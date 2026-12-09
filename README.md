@@ -21,3 +21,5 @@ Help users understand and estimate recipe expenses.
 - Easier recipe budgeting
 ## Future Improvements
 - Add cost-per-serving calculations.
+## Usage Tips
+Use current ingredient prices for realistic cost estimates.
