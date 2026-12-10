@@ -23,3 +23,5 @@ Help users understand and estimate recipe expenses.
 - Add cost-per-serving calculations.
 ## Usage Tips
 Use current ingredient prices for realistic cost estimates.
+## Testing Checklist
+- [ ] Verify total ingredient cost calculations.
